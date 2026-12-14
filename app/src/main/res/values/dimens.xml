@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="meter_max_width">316dp</dimen>
+    <dimen name="meter_label_max_width">196dp</dimen>
+    <dimen name="stacked_stat_spacing">8dp</dimen>
+</resources>

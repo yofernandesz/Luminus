@@ -1,0 +1,20 @@
+<resources>
+    <style name="Base.Theme.Luminus" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="colorPrimary">@color/aurora_purple</item>
+        <item name="colorSecondary">@color/aurora_blue</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+    </style>
+
+    <style name="Theme.Luminus" parent="Base.Theme.Luminus" />
+
+    <style name="Theme.Luminus.Starting" parent="Theme.Luminus">
+        <item name="android:windowBackground">@color/launch_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

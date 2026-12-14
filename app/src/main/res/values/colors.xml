@@ -1,0 +1,20 @@
+<resources>
+    <color name="background">#F7FAFF</color>
+    <color name="surface">#E9EFFF</color>
+    <color name="meter_surface">#B9EDFF</color>
+    <color name="aurora_purple">#6544C5</color>
+    <color name="aurora_blue">#3588E8</color>
+    <color name="text_primary">#17162E</color>
+    <color name="text_secondary">#555A78</color>
+    <color name="accent_text">#5636A7</color>
+    <color name="track">#BFCBED</color>
+    <color name="meter_ticks">#7E8AB3</color>
+    <color name="meter_glow">#213588E8</color>
+    <color name="card_outline">#CDD9F1</color>
+    <color name="ripple">#406544C5</color>
+    <color name="icon_white">#FFFFFF</color>
+    <color name="launch_background">#100B24</color>
+    <color name="launch_halo">#362061</color>
+    <color name="launch_gold">#FFD16C</color>
+    <color name="launch_ivory">#FFF3D9</color>
+</resources>

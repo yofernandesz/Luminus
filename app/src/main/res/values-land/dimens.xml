@@ -1,0 +1,4 @@
+<resources>
+    <dimen name="meter_max_width">216dp</dimen>
+    <dimen name="meter_label_max_width">148dp</dimen>
+</resources>

@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:paddingTop="22dp"
+            android:paddingBottom="28dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintWidth_max="680dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/brand_logo"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/brand_tile"
+                    android:importantForAccessibility="no"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/luminus_logo" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/Luminus.Text.Title"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:accessibilityHeading="true"
+                        android:text="@string/app_name"
+                        android:textSize="25sp"
+                        tools:targetApi="28" />
+
+                    <TextView
+                        style="@style/Luminus.Text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/tagline"
+                        android:textSize="13sp" />
+                </LinearLayout>
+
+                <androidx.appcompat.widget.AppCompatImageButton
+                    android:id="@+id/theme_button"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@drawable/theme_button"
+                    android:contentDescription="@string/theme_dark"
+                    android:focusable="true"
+                    android:scaleType="center"
+                    app:srcCompat="@drawable/ic_moon"
+                    app:tint="@color/text_primary" />
+            </LinearLayout>
+
+            <LinearLayout
+                style="@style/Luminus.Card"
+                android:layout_marginTop="24dp"
+                android:background="@drawable/meter_surface"
+                android:gravity="center_horizontal">
+
+                <TextView
+                    style="@style/Luminus.Text.Meta"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="@string/current_light" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/gauge"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.example.luminus.LightMeterView
+                        android:id="@+id/meter"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:importantForAccessibility="no"
+                        app:layout_constraintDimensionRatio="H,1:1"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintWidth_max="@dimen/meter_max_width" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="@id/meter"
+                        app:layout_constraintEnd_toEndOf="@id/meter"
+                        app:layout_constraintStart_toStartOf="@id/meter"
+                        app:layout_constraintTop_toTopOf="@id/meter"
+                        app:layout_constraintWidth_percent="0.64"
+                        app:layout_constraintWidth_max="@dimen/meter_label_max_width">
+
+                        <TextView
+                            android:id="@+id/lux"
+                            style="@style/Luminus.Text.Title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:autoSizeMaxTextSize="58sp"
+                            android:autoSizeMinTextSize="14sp"
+                            android:autoSizeStepGranularity="1sp"
+                            android:autoSizeTextType="uniform"
+                            android:fontFamily="sans-serif-light"
+                            android:gravity="center"
+                            android:importantForAccessibility="yes"
+                            android:maxLines="1"
+                            android:text="@string/no_value"
+                            android:textSize="58sp"
+                            android:textStyle="normal" />
+
+                        <TextView
+                            style="@style/Luminus.Text.Meta"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:importantForAccessibility="no"
+                            android:text="@string/lux" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@+id/level"
+                    style="@style/Luminus.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:accessibilityLiveRegion="polite"
+                    android:text="@string/awaiting"
+                    android:textSize="19sp" />
+
+                <TextView
+                    android:id="@+id/reading_note"
+                    android:accessibilityLiveRegion="polite"
+                    style="@style/Luminus.Text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:gravity="center"
+                    android:text="@string/meter_scale" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/pause_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:background="@drawable/theme_button"
+                    android:enabled="false"
+                    android:minHeight="48dp"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="8dp"
+                    android:text="@string/pause_measurement"
+                    android:textAllCaps="false"
+                    android:textColor="@color/measurement_action_text" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/analysis_card"
+                style="@style/Luminus.Card"
+                android:layout_marginTop="14dp">
+
+                <TextView
+                    style="@style/Luminus.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:text="@string/analysis_title"
+                    tools:targetApi="28" />
+
+                <TextView
+                    android:id="@+id/analysis_level"
+                    style="@style/Luminus.Text.Meta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:textAllCaps="true"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/analysis"
+                    style="@style/Luminus.Text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="@string/analysis_waiting" />
+
+                <LinearLayout
+                    android:id="@+id/recommendations"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:orientation="vertical"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/analysis_note"
+                    style="@style/Luminus.Text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="@string/levels_note"
+                    android:textSize="12sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/history_card"
+                style="@style/Luminus.Card"
+                android:layout_marginTop="14dp">
+
+                <TextView
+                    style="@style/Luminus.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:text="@string/history_title"
+                    tools:targetApi="28" />
+
+                <TextView
+                    style="@style/Luminus.Text"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/history_subtitle" />
+
+                <TextView
+                    android:id="@+id/chart_scale"
+                    style="@style/Luminus.Text.Meta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="@string/chart_empty" />
+
+                <com.example.luminus.LightChartView
+                    android:id="@+id/chart"
+                    android:layout_width="match_parent"
+                    android:layout_height="112dp"
+                    android:layout_marginTop="4dp"
+                    android:importantForAccessibility="no" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        style="@style/Luminus.Text"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/chart_past" />
+
+                    <TextView
+                        style="@style/Luminus.Text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/chart_now" />
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="16dp"
+                    android:background="@color/track"
+                    android:importantForAccessibility="no" />
+
+                <TextView
+                    style="@style/Luminus.Text.Title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:text="@string/session_title"
+                    android:textSize="15sp"
+                    tools:targetApi="28" />
+
+                <LinearLayout
+                    android:id="@+id/session_stats"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:baselineAligned="false">
+                    <LinearLayout style="@style/Luminus.Stat">
+
+                        <TextView
+                            style="@style/Luminus.Text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:importantForAccessibility="no"
+                            android:text="@string/stat_min" />
+
+                        <TextView
+                            android:id="@+id/min"
+                            style="@style/Luminus.Text.Title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/no_value" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/Luminus.Stat">
+
+                        <TextView
+                            style="@style/Luminus.Text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:importantForAccessibility="no"
+                            android:text="@string/stat_max" />
+
+                        <TextView
+                            android:id="@+id/max"
+                            style="@style/Luminus.Text.Title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/no_value" />
+                    </LinearLayout>
+
+                    <LinearLayout style="@style/Luminus.Stat">
+
+                        <TextView
+                            style="@style/Luminus.Text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:importantForAccessibility="no"
+                            android:text="@string/stat_avg" />
+
+                        <TextView
+                            android:id="@+id/avg"
+                            style="@style/Luminus.Text.Title"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="@string/no_value" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

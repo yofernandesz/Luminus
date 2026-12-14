@@ -1,0 +1,33 @@
+<resources>
+    <style name="Luminus" />
+    <style name="Luminus.Text">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+    <style name="Luminus.Text.Title">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+    <style name="Luminus.Text.Meta">
+        <item name="android:textColor">@color/accent_text</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:letterSpacing">0.09</item>
+    </style>
+    <style name="Luminus.Card">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">18dp</item>
+        <item name="android:background">@drawable/card_surface</item>
+        <item name="android:elevation">2dp</item>
+    </style>
+    <style name="Luminus.Stat">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+</resources>

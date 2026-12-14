@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Luminus</string>
+    <string name="tagline">Entenda a luz ao seu redor</string>
+    <string name="theme_dark">Ativar tema escuro</string>
+    <string name="theme_light">Ativar tema claro</string>
+    <string name="current_light">LUMINOSIDADE ATUAL</string>
+    <string name="lux">lux</string>
+    <string name="no_value">—</string>
+    <string name="awaiting">Aguardando primeira leitura</string>
+    <string name="meter_scale">Anel logarítmico · até 100.000 lux</string>
+    <string name="pause_measurement">Pausar medição</string>
+    <string name="resume_measurement">Retomar medição</string>
+    <string name="measurement_paused">Medição pausada · leitura e histórico congelados</string>
+    <string name="unavailable">Sensor de luminosidade indisponível</string>
+    <string name="unavailable_note">Este dispositivo não disponibiliza a medição de luz ambiente.</string>
+    <string name="sensor_start_failed">O sensor não iniciou. Volte a esta tela para tentar novamente.</string>
+    <string name="analysis_title">O que fazer agora</string>
+    <string name="analysis_waiting">As sugestões aparecem após a primeira leitura do sensor.</string>
+    <string name="level_dark">Ambiente escuro</string>
+    <string name="level_low">Iluminação baixa</string>
+    <string name="level_moderate">Iluminação moderada</string>
+    <string name="level_intense">Iluminação intensa</string>
+    <string name="analysis_dark">Aproveite a penumbra para desacelerar.</string>
+    <string name="analysis_low">A luz suave combina com atividades tranquilas.</string>
+    <string name="analysis_moderate">Use a luz disponível para tarefas de perto.</string>
+    <string name="analysis_intense">Aproveite a claridade para se mover e observar detalhes.</string>
+    <string name="levels_note">Sugestões indicativas. Ajuste a luz ao seu conforto.</string>
+
+    <!-- Each recommendation is a title followed by its description. -->
+    <string-array name="recommendations_dark">
+        <item>Descanso</item>
+        <item>Deite-se ou recoste-se e faça uma pausa longe das telas.</item>
+        <item>Meditação</item>
+        <item>Sente-se em um lugar confortável e concentre-se na respiração.</item>
+        <item>Podcast ou audiolivro</item>
+        <item>Escolha algo para ouvir e deixe a tela apagada.</item>
+    </string-array>
+    <string-array name="recommendations_low">
+        <item>Música tranquila</item>
+        <item>Coloque uma playlist e faça uma pausa sem olhar para a tela.</item>
+        <item>Conversa</item>
+        <item>Sente-se com alguém e aproveite a luz suave para conversar.</item>
+        <item>Escrita no diário</item>
+        <item>Use uma luminária perto do caderno para escrever sem forçar a vista.</item>
+    </string-array>
+    <string-array name="recommendations_moderate">
+        <item>Leitura</item>
+        <item>Posicione o livro onde a luz alcance a página sem criar sombras.</item>
+        <item>Estudo</item>
+        <item>Organize o material e ajuste a mesa para evitar reflexos na tela.</item>
+        <item>Desenho</item>
+        <item>Deixe a luz vir pelo lado oposto à mão que segura o lápis.</item>
+    </string-array>
+    <string-array name="recommendations_intense">
+        <item>Esportes</item>
+        <item>Aproveite a visibilidade para treinar ou jogar em um espaço livre.</item>
+        <item>Fotografia</item>
+        <item>Experimente ângulos diferentes para equilibrar luz e sombras.</item>
+        <item>Jardinagem</item>
+        <item>Observe as folhas de perto e verifique quais vasos precisam de água.</item>
+    </string-array>
+    <string name="history_title">Histórico de luminosidade</string>
+    <string name="history_subtitle">Últimos 60 segundos</string>
+    <string name="chart_empty">Aguardando amostras do sensor</string>
+    <string name="chart_scale">Escala de 0 a %1$s lux</string>
+    <string name="chart_past">−60 s</string>
+    <string name="chart_now">Agora</string>
+    <string name="session_title">Estatísticas da sessão</string>
+    <string name="stat_min">Mínima</string>
+    <string name="stat_max">Máxima</string>
+    <string name="stat_avg">Média</string>
+    <string name="value_lux">%1$s lux</string>
+    <string name="stat_accessible">%1$s: %2$s</string>
+    <string name="waiting_lux">Aguardando valor em lux</string>
+</resources>
